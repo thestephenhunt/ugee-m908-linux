@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Locate the package next to this script (repo checkout or installed copy).
+here="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
+export PYTHONPATH="$here${PYTHONPATH:+:$PYTHONPATH}"
+exec python3 -m ugee_m908.driver "$@"

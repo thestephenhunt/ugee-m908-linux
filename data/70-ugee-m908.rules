@@ -1,0 +1,6 @@
+# UGEE M908 (28bd:2902): let the logged-in user's driver read the tablet
+# (hidraw), read its parameters (usb device node) and create virtual
+# input devices (uinput).
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="28bd", ATTRS{idProduct}=="2902", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTRS{idVendor}=="28bd", ATTRS{idProduct}=="2902", TAG+="uaccess"
+KERNEL=="uinput", SUBSYSTEM=="misc", TAG+="uaccess", OPTIONS+="static_node=uinput"

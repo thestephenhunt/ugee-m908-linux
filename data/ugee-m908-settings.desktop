@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=UGEE M908 Settings
+Comment=Configure the UGEE M908 drawing tablet
+Exec=ugee-m908-settings
+Icon=input-tablet
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=tablet;pen;drawing;ugee;pressure;
